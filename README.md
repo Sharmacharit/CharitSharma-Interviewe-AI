@@ -3,7 +3,6 @@
 A smart web application designed to **automate the first round of technical screening** for full-stack developers.  
 This project harnesses the **Google Gemini API** to create timed, adaptive interviews that give candidates a realistic challenge while generating a detailed, scorable summary for recruiters.  
 
-**[➡️ Live Demo](https://your-live-demo-url.vercel.app/)** | **[🎥 Video Walkthrough](https://your-video-link.com/)**  
 
 ---
 
@@ -52,3 +51,4 @@ Follow these steps to run locally:
    ```bash
    git clone https://github.com/your-username/charit-sharma-ai-interview.git
    cd charit-sharma-ai-interview
+
